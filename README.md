@@ -1,10 +1,9 @@
-# Attest: public prototype for Gemini 4 Sprints, Pune Edition
+public prototype for Gemini 4 Sprints, Pune Edition
 
-Attest (https://getattest.dev) ranks developers on the code they have actually written, so recruiters can shortlist on evidence instead of keywords.
+
 
 This repository was created for the **Gemini 4 Sprints - Pune Edition (Hacksprint)** on Kaggle. It holds the public ranking prototype: a hybrid retrieval-and-ranking pipeline that scores candidates against a job description, described below.
 
-The full Attest product code, candidate data and credentials are kept private, so they are not included here.
 
 ---
 
@@ -429,6 +428,4 @@ See `submission_metadata.yaml` for team contact, reproduce command, AI tool decl
 
 ## License
 
-Built by Team Scalar
-# Recruitng-pipeline
-# Recruitng-pipeline
+Built by Tejas Kadam
