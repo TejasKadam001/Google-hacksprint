@@ -1,8 +1,18 @@
+# Attest: public prototype for Gemini 4 Sprints, Pune Edition
+
+Attest (https://getattest.dev) ranks developers on the code they have actually written, so recruiters can shortlist on evidence instead of keywords.
+
+This repository was created for the **Gemini 4 Sprints - Pune Edition (Hacksprint)** on Kaggle. It holds the public ranking prototype: a hybrid retrieval-and-ranking pipeline that scores candidates against a job description, described below.
+
+The full Attest product code, candidate data and credentials are kept private, so they are not included here.
+
+---
+
 #  Candidate Ranker
 
 Hybrid retrieval-and-ranking system for 100,000 plus anonymized job-seeker profiles and a single Senior ML/AI Engineer job description, the pipeline identifies the top  best-fit candidates, assigns ranks and scores, and generates per-candidate reasoning 
 
-**Repository:** [https://github.com/TejasKadam001/Recruitng-pipeline](https://github.com/TejasKadam001/Recruitng-pipeline)
+**Repository:** [https://github.com/TejasKadam001/Google-hacksprint](https://github.com/TejasKadam001/Google-hacksprint)
 **Sandbox Demo:** [HuggingFace Space](https://huggingface.co/spaces/tejaskadam001/redrob-ranker)
 
 
@@ -266,7 +276,7 @@ No generative LLM is used at ranking time. Reasoning is produced by deterministi
 ### Install
 
 ```bash
-git clone https://github.com/TejasKadam001/Recruitng-pipeline.git
+git clone https://github.com/TejasKadam001/Google-hacksprint.git
 cd Recruitng-pipeline
 pip install -r requirements.txt
 ```
@@ -321,7 +331,7 @@ flowchart LR
 
 ```python
 # Cell 1 — Clone
-!git clone https://github.com/TejasKadam001/Recruitng-pipeline.git/content/project
+!git clone https://github.com/TejasKadam001/Google-hacksprint.git/content/project
 %cd /content/project
 ```
 
